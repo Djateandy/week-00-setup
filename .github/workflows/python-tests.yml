@@ -6,7 +6,11 @@ on: [push]
 jobs:
   build:
     runs-on: ubuntu-latest
-
+    steps:
+      - name: Show startup information
+        run: |
+          echo "GitHub Actions runner started"
+          python --version
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
